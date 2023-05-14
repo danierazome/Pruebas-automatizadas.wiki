@@ -1,4 +1,4 @@
-# Escenarios de pruebas diseñado y ejecutados con kraken
+
 
 ### Escenario: 01-Crear Post y rastrearlo con el buscador 
 
