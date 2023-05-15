@@ -1,0 +1,17 @@
+# Introducción
+Resemble JS es una biblioteca JavaScript que se utiliza para comparar imágenes y generar diferencias visuales entre ellas.
+
+# Ventajas de la Herramienta
+
+* Comparación visual precisa: Resemble.js utiliza algoritmos sofisticados para analizar píxel por píxel de las imágenes y generar un informe detallado sobre las diferencias visuales entre ellas. Esto permite una comparación precisa y confiable de las imágenes, incluso en casos de cambios sutiles.
+* Personalización y configuración: La biblioteca ofrece una serie de opciones de configuración que permiten ajustar el umbral de diferencia y otros parámetros según las necesidades específicas del proyecto. Esto proporciona flexibilidad para adaptar la comparación a diferentes casos de uso.
+* Fácil integración: Resemble.js es una biblioteca de JavaScript liviana y de fácil integración. Puede emplearse tanto en entornos de desarrollo front-end como back-end, lo que facilita su implementación en diferentes tipos de proyectos y aplicaciones.
+* Amplia compatibilidad: La biblioteca es compatible con una variedad de formatos de imagen comunes, como JPEG, PNG y GIF. Esto permite comparar imágenes en diferentes formatos sin problemas.
+* Informes visuales claros: Resemble.js genera informes visuales claros y detallados que resaltan las diferencias entre las imágenes de una manera fácil de entender. Estos informes pueden ayudar a identificar rápidamente las áreas específicas en las que las imágenes difieren, lo que resulta útil para el análisis y la depuración.
+
+# Desventajas de la Herramienta
+* Sensibilidad a cambios menores: Debido a que Resemble.js compara píxel por píxel, incluso los cambios menores en una imagen, como cambios de color sutiles o artefactos de compresión, pueden generar diferencias significativas en el informe de comparación. Esto puede conducir a falsos positivos o a una sobreestimación de las diferencias reales entre las imágenes.
+* Limitaciones en la detección de cambios estructurales: Resemble.js se centra en la comparación visual de las imágenes, lo que significa que no puede detectar cambios estructurales o de contenido más profundos, como cambios en la disposición de elementos o en la composición de la imagen. Si se necesitan comparaciones más avanzadas que vayan más allá de la apariencia visual, puede que sea necesario utilizar otras técnicas o herramientas complementarias.
+* Rendimiento en imágenes grandes: El rendimiento de Resemble.js puede verse afectado cuando se comparan imágenes de gran tamaño, especialmente si la cantidad de píxeles es considerable. Debido al enfoque exhaustivo en el análisis píxel por píxel, la comparación puede volverse lenta y consumir recursos significativos, lo que puede afectar el rendimiento general de la aplicación.
+* Dependencia de JavaScript: Al ser una biblioteca de JavaScript, Resemble.js requiere que los usuarios tengan habilitado JavaScript en sus navegadores o entornos de ejecución. Esto puede ser una limitación si se necesita realizar comparaciones de imágenes en un contexto donde JavaScript no está disponible o no es deseable emplearlo.
+* Mantenimiento y actualizaciones: Al igual que con cualquier biblioteca o herramienta de software, es importante tener en cuenta el mantenimiento y las actualizaciones de Resemble.js. Si no se realizan actualizaciones periódicas, es posible que se pierdan nuevas características, mejoras de rendimiento o correcciones de errores importantes que podrían afectar la precisión y la confiabilidad de las comparaciones de imágenes.
